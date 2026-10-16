@@ -42,16 +42,12 @@ Consulta les diferents seccions de la wiki per conèixer el projecte en profundi
 
 | Secció | Descripció |
 | --- | --- |
-| [[Visió general](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Home)](Home) | Presentació i objectius de PROCICOORD. |
-| [[Funcionalitats](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Funcionalitats)](Funcionalitats) | Mecàniques i sistemes del simulador. |
-| [[Interfície i mapa](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Interficie-i-mapa)](Interficie-i-mapa) | Organització de la pantalla, capes i elements geogràfics. |
-| [[Motor de simulació](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Motor-de-simulacio)](Motor-de-simulacio) | Generació d'esdeveniments i evolució de les emergències. |
-| [[Incidències](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Incidencies)](Incidencies) | Tipus, estats, gravetat i relacions entre incidències. |
-| [[Comunicacions](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Comunicacions)](Comunicacions) | Fonts d'informació i flux de comunicacions. |
-| [[Sistema d'alertes](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Sistema-d-alertes)](Sistema-d-alertes) | Gestió d'ES-Alert i comunicacions públiques. |
-| [[Arquitectura tècnica](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Arquitectura-tecnica)](Arquitectura-tecnica) | Estructura del codi i tecnologies utilitzades. |
-| [[Full de ruta](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Full-de-ruta)](Full-de-ruta) | Funcionalitats previstes i desenvolupament futur. |
-| [[Contribuir al projecte](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Contribuir)](Contribuir) | Com col·laborar en el desenvolupament. |
+| [Visió general](https://github.com/arnautm-dev/procicat-joc/wiki) | Presentació i objectius de PROCICOORD. |
+| [Funcionalitats](https://github.com/arnautm-dev/procicat-joc/wiki/Funcionalitats) | Mecàniques i sistemes del simulador. |
+| [Interfície i mapa](https://github.com/arnautm-dev/procicat-joc/wiki/Interf%C3%ADcie-i-mapa) | Organització de la pantalla, capes, elements geogràfics i estils. |
+| [Arquitectura tècnica](https://github.com/arnautm-dev/procicat-joc/wiki/Arquitectura) | Estructura del codi i tecnologies utilitzades. |
+| [Full de ruta](https://github.com/arnautm-dev/procicat-joc/wiki/Full-de-Ruta) | Funcionalitats previstes i desenvolupament futur. |
+| [Contribuir al projecte](https://github.com/arnautm-dev/procicat-joc/wiki/Funcionalitats) | Com col·laborar en el desenvolupament. |
 
 *Les seccions enllaçades es poden anar creant a mesura que avanci el projecte.*
 
@@ -77,8 +73,8 @@ Les aportacions, les idees i les propostes de millora són benvingudes.
 Si vols contribuir al projecte, pots:
 
 - Obrir una *issue* al repositori per proposar una funcionalitat, informar d'un problema o debatre una millora.
-- Consultar la pàgina [[Contribuir al projecte](https://chatgpt.com/g/g-p-6ac91620b15c8191a70e9f095b14bd6a-procicoord/c/Contribuir)](Contribuir).
-- Posar-te en contacte amb l'autor del projecte a través del correu electrònic: [[arnautm-dev@proton.me](mailto:arnautm-dev@proton.me)](mailto:arnautm-dev@proton.me).
+- Consultar la pàgina [Contribuir al projecte](https://github.com/arnautm-dev/procicat-joc/wiki/Contribuir-al-projecte).
+- Posar-te en contacte amb l'autor del projecte a través del correu electrònic: [arnautm-dev@proton.me](mailto:arnautm-dev@proton.me).
 
 ---
 
