@@ -1,1 +1,1 @@
-sdafsadf
+_pàgina pendent de redacció_
