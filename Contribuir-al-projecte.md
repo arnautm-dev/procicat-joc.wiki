@@ -1,5 +1,3 @@
-# Contribuir a PROCICOORD
-
 Volem que **PROCICOORD** sigui un simulador de Protecció Civil cada vegada més complet. Totes les contribucions són benvingudes: noves funcionalitats, millores visuals, correcció d'errors i documentació.
 
 ## Com contribuir
